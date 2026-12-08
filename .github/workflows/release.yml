@@ -1,0 +1,17 @@
+# Push a tag (v0.1, v0.2, ...): GitHub builds MINO-LAB with the FM-1 Firmware Hub's shared, reviewed workflow,
+# attests the package ("Built from source on GitHub" on the hub) and publishes it as the tag's release.
+name: release
+on:
+  push:
+    tags: ['v*']
+jobs:
+  build:
+    uses: zvenson/fm1-build/.github/workflows/build.yml@v1
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      build: ./build.sh --release "${GITHUB_REF_NAME#v}"
+      packages: build/*.fwsc
+      test: sh tests/run_host.sh

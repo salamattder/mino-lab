@@ -1,0 +1,10 @@
+{
+  "displayname": "MINO-LAB",
+  "what": "A parallel generative synth in a maze, inspired by Moog's Labyrinth: sine and triangle VCOs with through-zero FM, ring mod and noise, a wavefolder and LP/BP filter in series or parallel, and two 8-step generative sequencers with CORRUPT and BIT FLIP. Theseus and the Minotaur walk the steps.",
+  "kinds": [
+    "synth"
+  ],
+  "image": "docs/screen.png",
+  "color": "#ECB03C",
+  "sounds": "own"
+}
