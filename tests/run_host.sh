@@ -4,13 +4,6 @@
 # Fails on a crash, on undefined behaviour or a bad memory access (the sanitisers), on clipping or on silence.
 set -e
 cd "$(dirname "$0")/.."
-# fm1-dock, pinned (no submodule needed: a plain copy of this folder builds too)
-FM1_DOCK_COMMIT=b3e87ec4423fd5ee58821a9bbdc4764727a022bd
-if [ ! -f fm1-dock/tools/build.py ]; then
-    rm -rf fm1-dock
-    git clone -q https://github.com/joakimeriksson/fm1-dock fm1-dock
-    git -C fm1-dock checkout -q "$FM1_DOCK_COMMIT"
-fi
 mkdir -p build/host
 FL="-Imodule -Ifm1-dock/firmware/dock -Ifm1-dock/firmware/gen -Wall -Wno-unused-function -Wno-missing-field-initializers -Wdouble-promotion -Werror=double-promotion"
 cc -g -O1 -fsanitize=address,undefined -fno-sanitize-recover=all $FL -o build/host/check tests/host.c -lm
