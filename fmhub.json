@@ -5,5 +5,5 @@
   "kinds": ["synth"],
   "image": "docs/screen.png",
   "color": "#ECB03C",
-  "sounds": "own"
+  "sounds": "own: the demo MP3 is MINO-LAB's own synth, rendered from its code; the firmware has no samples"
 }
