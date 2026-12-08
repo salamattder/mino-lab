@@ -1,9 +1,8 @@
 {
+  "what": "A generative synth in a maze, inspired by Moog's Labyrinth. Sine and triangle oscillators with FM, ring mod and noise feed a wavefolder and filter, in series or parallel. Two 8-step sequencers rewrite themselves as they play while Theseus and the Minotaur walk the steps. Drives synths over MIDI.",
   "displayname": "MINO-LAB",
-  "what": "A parallel generative synth in a maze, inspired by Moog's Labyrinth: sine and triangle VCOs with through-zero FM, ring mod and noise, a wavefolder and LP/BP filter in series or parallel, and two 8-step generative sequencers with CORRUPT and BIT FLIP. Theseus and the Minotaur walk the steps.",
-  "kinds": [
-    "synth"
-  ],
+  "author": "Chewie",
+  "kinds": ["synth"],
   "image": "docs/screen.png",
   "color": "#ECB03C",
   "sounds": "own"
