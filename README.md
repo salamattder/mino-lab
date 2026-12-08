@@ -83,7 +83,7 @@ fm1-dock's.
 ```sh
 git clone <this repository>                 # build.sh fetches fm1-dock at its pinned commit
 fm1-dock/tools/get_toolchain.sh             # JieLi's Linux toolchain, as fm1-dock builds
-./build.sh --release 0.1                    # -> build/mino-lab-0.1.fwsc, identity FM-1_964
+./build.sh --release 0.1                    # -> build/mino-lab-0.1.fwsc, identity FM-1_96410
 sh tests/run_host.sh                        # the module on this computer: screens, sound, sanitisers
 ```
 
